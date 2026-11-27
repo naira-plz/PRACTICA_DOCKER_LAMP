@@ -184,3 +184,34 @@ Porque permiten separar las credenciales de acceso del código fuente. De esta m
 Si MySQL deja de funcionar, PHP no podrá establecer la conexión ni realizar consultas a la base de datos. Como consecuencia, la página que muestra los servicios dejará de recuperar los registros hasta que el servicio MySQL vuelva a estar disponible.
 
 La prueba de comunicación ha finalizado correctamente, mostrando los cinco registros de la tabla `servicios` en el navegador.
+## 9. Ciclo de vida y persistencia
+
+Para comprobar el ciclo de vida de los contenedores, se han ejecutado diferentes comandos de Docker Compose.
+
+### Detención de los servicios
+
+Se ha utilizado el comando `docker compose stop` para detener todos los servicios activos sin eliminar los contenedores.
+
+Posteriormente, se ha comprobado desde el navegador que la página web dejó de estar disponible, mostrando el error `ERR_CONNECTION_REFUSED`.
+
+![Servidor detenido](capturas/stop.png)
+
+### Evidencias del ciclo de vida
+
+![Ciclo de vida de los contenedores](capturas/ciclo-vida.png)
+## Evidencias del proyecto
+
+### Contenedores Docker
+![Docker](capturas/docker.png)
+
+### Página principal LAMP
+![Servidor](capturas/servidor.png)
+
+### Estructura de MySQL
+![MySQL](capturas/mysql.png)
+
+### Registros de servicios
+![Servicios](capturas/servicios.png)
+
+### Ciclo de vida de los contenedores
+![Ciclo de vida](capturas/ciclo-vida.png)
