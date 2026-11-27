@@ -6,4 +6,3 @@
 /www/**
 .DS_Store
 /buildtest
-backup.env
